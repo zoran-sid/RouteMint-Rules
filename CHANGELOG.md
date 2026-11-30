@@ -2,6 +2,28 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-11-30
+
+- **cn-ip6**：3451 → 3444（-7）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-ads**：38444 → 38516（+72）
+  - 新增：DOMAIN-SUFFIX,abilityworkout.com, DOMAIN-SUFFIX,ackprovided.com, DOMAIN-SUFFIX,adnixa.com, DOMAIN-SUFFIX,ads.thnnn.com, DOMAIN-SUFFIX,ads.wanxz.com, DOMAIN-SUFFIX,adsappsvideostorage-h7bcb3c3cdg4c8gd.b02.azurefd.net, DOMAIN-SUFFIX,aizen-ad-manager.up.railway.app, DOMAIN-SUFFIX,alongwindedguy.com …
+  - 删除：DOMAIN-SUFFIX,app.termly.io, DOMAIN-SUFFIX,jssdk.gajukogyxywahu.com, DOMAIN-SUFFIX,pbs.hbagency.it
+- **reject-malware**：19272 → 19287（+15）
+  - 新增：DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,103.75.190.47, DOMAIN-SUFFIX,105.159.199.111, DOMAIN-SUFFIX,109.166.211.222, DOMAIN-SUFFIX,111.178.125.227, DOMAIN-SUFFIX,112.155.248.107, DOMAIN-SUFFIX,112.232.89.240, DOMAIN-SUFFIX,112.233.2.104 …
+  - 删除：DOMAIN-SUFFIX,1.61.202.234, DOMAIN-SUFFIX,101.108.252.112, DOMAIN-SUFFIX,107.175.88.100, DOMAIN-SUFFIX,109.107.155.75, DOMAIN-SUFFIX,109.236.46.215, DOMAIN-SUFFIX,109.69.79.44, DOMAIN-SUFFIX,112.239.123.248, DOMAIN-SUFFIX,112.242.12.244 …
+- **reject-tracker**：669 → 672（+3）
+  - 新增：DOMAIN-SUFFIX,getripple.ai, DOMAIN-SUFFIX,roirevolution.com, DOMAIN-SUFFIX,swopstore.com, DOMAIN-SUFFIX,tcapi.io
+  - 删除：DOMAIN-SUFFIX,impct.site
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40148 | 79336 | 98623 |
+| overseas | 18046 | 57234 | 76521 |
+| overseas-return | 16901 | 56089 | 75376 |
+| cn-mainland-lite | 13427 | 52615 | 71902 |
+
 ## 2026-11-29
 
 - **cn-ip**：6235 → 6226（-9）
