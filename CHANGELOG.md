@@ -2,6 +2,32 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-01
+
+- **apple**：1453 → 1425（-28）
+  - 新增：DOMAIN-SUFFIX,apple-support.akadns.net, DOMAIN-SUFFIX,apple.com.akadns.net, DOMAIN-SUFFIX,apple.com.edgekey.net, DOMAIN-SUFFIX,cdn-apple.com.akadns.net, DOMAIN-SUFFIX,icloud.com.akadns.net, DOMAIN-SUFFIX,icloud.com.edgekey.net, DOMAIN-SUFFIX,ls-apple.com.akadns.net, DOMAIN-SUFFIX,origin-apple.com.akadns.net …
+  - 删除：DOMAIN,adcdownload.apple.com.akadns.net, DOMAIN,apple.com.akadns.net, DOMAIN,cds.apple.com.akadns.net, DOMAIN,certs-lb.apple.com.akadns.net, DOMAIN,cl1-cdn.origin-apple.com.akadns.net, DOMAIN,cl2-cdn.origin-apple.com.akadns.net, DOMAIN,cl3-cdn.origin-apple.com.akadns.net, DOMAIN,cl4-cdn.origin-apple.com.akadns.net …
+- **cn**：6229 → 6230（+1）
+  - 新增：DOMAIN-SUFFIX,chatterflycdn.com, DOMAIN-SUFFIX,giteeusercontent.com, DOMAIN-SUFFIX,workbuddy.host
+  - 删除：DOMAIN-SUFFIX,123juzi.com, DOMAIN-SUFFIX,123juzi.net
+- **proxy**：18348 → 18349（+1）
+  - 新增：DOMAIN-SUFFIX,alibabacloudsso.com
+- **reject-ads**：38516 → 38900（+384）
+  - 新增：DOMAIN-SUFFIX,067a2a55c5.2b3de9e8f4.com, DOMAIN-SUFFIX,0b8igaax.xyz, DOMAIN-SUFFIX,0e15eece90.8f6bd5c700.com, DOMAIN-SUFFIX,112f2e1517.71b2d37f74.com, DOMAIN-SUFFIX,13cb.xug8mp4pjugqbrqupnf.cyou, DOMAIN-SUFFIX,1bx.xvp5fixtefmmgn.cfd, DOMAIN-SUFFIX,1c.9tzeie61jyjnqtt.cyou, DOMAIN-SUFFIX,1clicklabs.io …
+  - 删除：DOMAIN-SUFFIX,00c6c88efd.e5ad8b54ee.com, DOMAIN-SUFFIX,1d7e60f18a.33cd95e164.com, DOMAIN-SUFFIX,287c7eca4f.a9d4750f56.com, DOMAIN-SUFFIX,30b2635297.960021c71c.com, DOMAIN-SUFFIX,30d48a7af1.5852e7a452.com, DOMAIN-SUFFIX,38710f41e0.9334fb3562.com, DOMAIN-SUFFIX,3deb5cf44b.62a53367c9.com, DOMAIN-SUFFIX,4031a423ab.82d36b5fc4.com …
+- **reject-malware**：19287 → 19335（+48）
+  - 新增：DOMAIN-SUFFIX,1.171.15.217, DOMAIN-SUFFIX,1.189.118.133, DOMAIN-SUFFIX,103.153.68.126, DOMAIN-SUFFIX,103.172.186.176, DOMAIN-SUFFIX,103.94.142.201, DOMAIN-SUFFIX,112.239.122.84, DOMAIN-SUFFIX,112.239.99.159, DOMAIN-SUFFIX,112.242.56.24 …
+  - 删除：DOMAIN-SUFFIX,102.220.160.142, DOMAIN-SUFFIX,102.220.160.223, DOMAIN-SUFFIX,103.240.211.121, DOMAIN-SUFFIX,103.247.164.242, DOMAIN-SUFFIX,103.83.87.122, DOMAIN-SUFFIX,105.184.91.101, DOMAIN-SUFFIX,105.224.39.134, DOMAIN-SUFFIX,105.225.115.56 …
+- **reject-tracker**：672 → 673（+1）
+  - 新增：DOMAIN-SUFFIX,roobrik.com
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40122 | 79695 | 99030 |
+| overseas | 18047 | 57620 | 76955 |
+| overseas-return | 16902 | 56475 | 75810 |
+| cn-mainland-lite | 13428 | 53001 | 72336 |
+
 ## 2026-11-30
 
 - **cn-ip6**：3451 → 3444（-7）
