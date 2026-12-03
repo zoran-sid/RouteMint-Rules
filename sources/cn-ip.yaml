@@ -3,9 +3,8 @@ meta:
   description: 中国大陆 IP 段
   strategy: "🎯 全球直连"
   notes: |
-    来自 gaoyifan/china-operator-ip（MIT，按 BGP/ASN 生成，每日更新），
-    比 APNIC 注册数据更贴近真实路由。IPv6 单独拆到 cn-ip6，
-    关闭 IPv6 的客户端可以只引用这一份。
+    同步 gaoyifan/china-operator-ip 的 china-rir 列表（MIT），
+    以 BGP 路由分类为主，补充尚未宣告的中国注册地址。IPv6 单独放在 cn-ip6。
 include:
   - upstream: china-operator-ip
-    categories: [china.txt]
+    categories: [china-rir.txt]

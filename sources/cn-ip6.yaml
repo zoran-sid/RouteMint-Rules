@@ -3,8 +3,7 @@ meta:
   description: 中国大陆 IPv6 段
   strategy: "🎯 全球直连"
   notes: |
-    与 cn-ip 同源，拆开是为了让 ipv6: false 的客户端（含本仓库默认模板）
-    和精简版预设省掉这三千多条规则。
+    同步 china-rir 的 IPv6 列表。关闭 IPv6 的客户端和精简版预设可只引用 cn-ip。
 include:
   - upstream: china-operator-ip
-    categories: [china6.txt]
+    categories: [china-rir6.txt]

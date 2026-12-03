@@ -30,8 +30,7 @@ upstreams:
     license: MIT
     license_url: https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/LICENSE
     homepage: https://github.com/gaoyifan/china-operator-ip
-    # 由 BGP/ASN 生成，比 APNIC 注册数据更贴近实际路由；IPv4/IPv6 分文件。
-    notes: 每日更新；china46.txt 同时含 v4/v6。
+    notes: 每日更新；china-rir 系列在 BGP 分类基础上补充尚未宣告的中国注册地址。
     on_failure: snapshot
 
   shadowwhisperer:
