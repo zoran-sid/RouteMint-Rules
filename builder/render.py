@@ -80,6 +80,12 @@ def tier_categories(preset: Preset, tier: str) -> list[str]:
     return categories_for(preset, tier)
 
 
+def _uses_local_dns(category: str, mainland: bool) -> bool:
+    if category in {"private", "game-download", "baidu-pan", "steam-direct"}:
+        return True
+    return not mainland and category == "cn"
+
+
 def build_context(preset: Preset, tier: str, builds: dict, urls: dict, generated_at: str) -> dict:
     categories = tier_categories(preset, tier)
     groups = [
@@ -151,7 +157,7 @@ def build_context(preset: Preset, tier: str, builds: dict, urls: dict, generated
         if item.domain_rules and not ref.category.startswith("reject-"):
             # DNS follows the service policy, including a manually chosen DIRECT.
             # A return-media query must leave through the same mainland exit.
-            if ref.category in {"private", "game-download", "baidu-pan", "steam-direct"}:
+            if _uses_local_dns(ref.category, mainland):
                 servers = ["system"]
             elif ref.category in {"cn", "cn-region-locked"}:
                 servers = [f"https://dns.alidns.com/dns-query#{policy}"]
@@ -374,6 +380,7 @@ def _singbox_model(preset: Preset, groups: list[dict], categories: list[str], bu
     ]
     dns_rules: list[dict] = []
     dns_servers: list[dict] = []
+    mainland = preset.id.startswith("cn-mainland")
 
     for ref in preset.rules:
         if ref.final or ref.category not in categories:
@@ -387,12 +394,12 @@ def _singbox_model(preset: Preset, groups: list[dict], categories: list[str], bu
                     "tag": tag,
                     "format": "binary",
                     "url": f"{urls['jsdelivr']}@{urls['branch']}/rules/{ref.category}/{ref.category}.srs",
-                    "download_detour": "proxy" if preset.id.startswith("cn-mainland") else "direct",
+                    "download_detour": "proxy" if mainland else "direct",
                 }
             )
             route_rules.append({"rule_set": tag, "outbound": policy_tag[ref.policy or "DIRECT"]})
         if item.domain_rules and not ref.category.startswith("reject-"):
-            if ref.category in {"private", "game-download", "baidu-pan", "steam-direct"}:
+            if _uses_local_dns(ref.category, mainland):
                 dns_tag = "local"
             else:
                 outbound = policy_tag[ref.policy or "DIRECT"]
@@ -409,7 +416,7 @@ def _singbox_model(preset: Preset, groups: list[dict], categories: list[str], bu
 
     return {
         "dns_servers": dns_servers,
-        "default_dns": "domestic" if preset.id.startswith("cn-mainland") else "local",
+        "default_dns": "domestic" if mainland else "local",
         "outbounds": outbounds,
         "rule_sets": rule_sets,
         "rules": route_rules,

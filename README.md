@@ -55,6 +55,8 @@ Shadowrocket 可直接在「配置」中添加地址；其余客户端按[导入
 
 AI 优先于 Google 大类匹配。Netflix、Disney+、HBO/Max、Prime Video 分别选出口；在 mihomo、Surge、Loon、sing-box 中可继承固定的流媒体出口；Shadowrocket 和 Quantumult X 按下方说明绑定节点。
 
+普通国内服务和百度网盘直连，并使用当前网络的 DNS，让服务按当地网络调度可用的 CDN。小火箭请在「首页 → 全局路由」选择「配置」，使直连规则生效。
+
 | 客户端 | 配置地址 | 二维码 |
 |---|---|---|
 | mihomo / Clash Meta 内核 | [订阅配置](https://cdn.jsdelivr.net/gh/zoran-sid/RouteMint-Rules@release/configs/overseas/ads-light/mihomo.conf) | [二维码](docs/qr/overseas-mihomo.png) |
@@ -80,6 +82,8 @@ AI 优先于 Google 大类匹配。Netflix、Disney+、HBO/Max、Prime Video 分
 ### 海外回国：国内限区媒体走大陆出口
 
 导入后在「🏠 回国」中选择实际落地中国大陆的节点。未选择前默认拒绝该组流量，避免误走普通境外节点。
+
+B 站、腾讯视频等已收录的媒体接口和播放 CDN 使用同一个回国出口。微信、邮件、购物和网盘仍走直连。
 
 | 客户端 | 配置地址 | 二维码 |
 |---|---|---|

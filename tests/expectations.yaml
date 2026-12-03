@@ -139,6 +139,11 @@ cases:
   # 回国媒体补齐 CDN，普通国内服务继续直连。
   - {domain: 71edge.com, preset: overseas-return, category: cn-region-locked, policy: "🏠 回国"}
   - {domain: acgvideo.com, preset: overseas-return, category: cn-region-locked, policy: "🏠 回国"}
+  - {domain: www.bili2233.cn, preset: overseas-return, category: cn-region-locked, policy: "🏠 回国"}
+  - {domain: vhot2.qqvideo.tc.qq.com, preset: overseas-return, category: cn-region-locked, policy: "🏠 回国"}
+  - {domain: video.dispatch.tc.qq.com, preset: overseas-return, category: cn-region-locked, policy: "🏠 回国"}
+  - {domain: vhot2.qqvideo.tc.qq.com, preset: overseas, category: cn, policy: "🎯 全球直连"}
   - {domain: ykimg.alicdn.com, preset: overseas-return, category: cn-region-locked, policy: "🏠 回国"}
   - {domain: mail.qq.com, preset: overseas-return, category: cn, policy: "🎯 全球直连"}
+  - {domain: weixin.qq.com, preset: overseas-return, category: cn, policy: "🎯 全球直连"}
   - {domain: music.163.com, preset: cn-mainland, category: cn, policy: "🎯 全球直连"}

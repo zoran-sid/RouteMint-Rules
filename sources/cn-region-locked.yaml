@@ -8,11 +8,19 @@ meta:
     腾讯视频、优酷、芒果 TV、QQ 音乐。
     只收媒体域名，不收 qq.com / 163.com 这种会被聊天、邮箱共用的主域，
     否则回国组会顺手把微信、邮件也拖进去。
+  references:
+    - https://github.com/v2fly/domain-list-community/blob/master/data/bilibili
+    - https://developer.cloud.tencent.com/article/1005163
+    - https://developer.cloud.tencent.com/article/1460721
 include: []
 add:
   # B 站（含视频 CDN 与 API）
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,b23.tv
+  - DOMAIN-SUFFIX,bili22.cn
+  - DOMAIN-SUFFIX,bili2233.cn
+  - DOMAIN-SUFFIX,bili23.cn
+  - DOMAIN-SUFFIX,bili33.cn
   - DOMAIN-SUFFIX,biliapi.net
   - DOMAIN-SUFFIX,biliapi.com
   - DOMAIN-SUFFIX,bilibili.co
@@ -34,8 +42,11 @@ add:
   - DOMAIN-SUFFIX,qy.net
   # 腾讯视频（避开 qq.com 主域）
   - DOMAIN-SUFFIX,v.qq.com
+  - DOMAIN-SUFFIX,tv.qq.com
   - DOMAIN-SUFFIX,vv.video.qq.com
   - DOMAIN-SUFFIX,video.qq.com
+  - DOMAIN-SUFFIX,qqvideo.tc.qq.com
+  - DOMAIN,video.dispatch.tc.qq.com
   - DOMAIN-SUFFIX,puui.qpic.cn
   # 优酷
   - DOMAIN-SUFFIX,youku.com

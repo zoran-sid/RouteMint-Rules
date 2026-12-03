@@ -287,6 +287,13 @@ def test_service_dns_uses_the_service_exit_and_overseas_defaults_are_local(built
         server = next(server for server in sb["dns"]["servers"] if server["tag"] == rule["server"])
         assert server["detour"] == sbtag
         assert "/" not in server["server"] and server["path"] == "/dns-query"
+        assert mh["dns"]["nameserver-policy"]["rule-set:cn"] == ["system"]
+        cn_rule = next(rule for rule in sb["dns"]["rules"] if rule["rule_set"] == "rs-cn")
+        assert cn_rule["server"] == "local"
+        if category == "cn-region-locked":
+            dns_order = list(mh["dns"]["nameserver-policy"])
+            assert dns_order.index("rule-set:cn-region-locked") < dns_order.index("rule-set:cn")
+            assert sb["dns"]["rules"].index(rule) < sb["dns"]["rules"].index(cn_rule)
 
 
 def test_shadowrocket_update_url_is_a_plain_url_and_named_profile_exists(built):

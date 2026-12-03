@@ -32,9 +32,9 @@ def _category(cid: str, rules: list[str], meta: dict | None = None) -> CategoryB
     )
 
 
-def _preset(rules: list[RuleRef], groups: list[Group]) -> Preset:
+def _preset(rules: list[RuleRef], groups: list[Group], *, preset_id: str = "p") -> Preset:
     return Preset(
-        id="p",
+        id=preset_id,
         label="P",
         tagline="",
         audience="",
@@ -99,6 +99,7 @@ def test_dns_policy_splits_domestic_and_foreign():
             RuleRef(final="🐟 漏网之鱼"),
         ],
         GROUPS,
+        preset_id="cn-mainland",
     )
     context = build_context(preset, "ads-off", builds, URLS, "2026-01-01T00:00:00Z")
     policy = {item["key"]: item["servers"] for item in context["dns_policy"]}
