@@ -2,6 +2,34 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-03
+
+- **ai**：227 → 231（+4）
+  - 新增：DOMAIN-SUFFIX,ai.meta.com, DOMAIN-SUFFIX,aidemos.meta.com, DOMAIN-SUFFIX,llama.com, DOMAIN-SUFFIX,vibes.ai
+- **ai-others**：167 → 171（+4）
+  - 新增：DOMAIN-SUFFIX,ai.meta.com, DOMAIN-SUFFIX,aidemos.meta.com, DOMAIN-SUFFIX,llama.com, DOMAIN-SUFFIX,vibes.ai
+- **cn**：6230 → 6298（+68）
+  - 新增：DOMAIN-SUFFIX,360dlcdn.com, DOMAIN-SUFFIX,360shuke.com, DOMAIN-SUFFIX,53inside.com, DOMAIN-SUFFIX,53zaixian.com, DOMAIN-SUFFIX,7road.com, DOMAIN-SUFFIX,95ykf.com, DOMAIN-SUFFIX,baoxuexiedu.com, DOMAIN-SUFFIX,bjsubway.com …
+- **cn-ip**：6226 → 6255（+29）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3444 → 3432（-12）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-ads**：38900 → 38951（+51）
+  - 新增：DOMAIN-SUFFIX,5d32q.com, DOMAIN-SUFFIX,a.videobaba.xyz, DOMAIN-SUFFIX,aabdmn.com, DOMAIN-SUFFIX,adnetwork.bet, DOMAIN-SUFFIX,adsbetnet.com, DOMAIN-SUFFIX,adtrk.org, DOMAIN-SUFFIX,ahousewaits.com, DOMAIN-SUFFIX,artbranch.net …
+  - 删除：DOMAIN-SUFFIX,a.felor.xyz, DOMAIN-SUFFIX,echo.teasernet.com, DOMAIN-SUFFIX,filter.trackingnodesecure.com, DOMAIN-SUFFIX,u51.aabdmn.com, DOMAIN-SUFFIX,u52.aabdmn.com, DOMAIN-SUFFIX,xml-v4.trackingnodesecure.com, DOMAIN-SUFFIX,xml.trackingnodesecure.com
+- **reject-malware**：19335 → 19336（+1）
+  - 新增：DOMAIN-SUFFIX,100.76.56.185, DOMAIN-SUFFIX,101.29.17.196, DOMAIN-SUFFIX,102.135.110.66, DOMAIN-SUFFIX,103.116.52.140, DOMAIN-SUFFIX,103.123.98.220, DOMAIN-SUFFIX,103.173.173.98, DOMAIN-SUFFIX,103.247.164.242, DOMAIN-SUFFIX,105.186.70.214 …
+  - 删除：DOMAIN-SUFFIX,103.18.13.107, DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,103.28.35.195, DOMAIN-SUFFIX,103.80.57.126, DOMAIN-SUFFIX,105.184.239.231, DOMAIN-SUFFIX,105.184.68.41, DOMAIN-SUFFIX,105.186.112.68, DOMAIN-SUFFIX,105.186.146.124 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40211 | 79835 | 99171 |
+| overseas | 18136 | 57760 | 77096 |
+| overseas-return | 16991 | 56615 | 75951 |
+| cn-mainland-lite | 13529 | 53153 | 72489 |
+
 ## 2026-12-01
 
 - **apple**：1453 → 1425（-28）
