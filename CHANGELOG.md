@@ -2,6 +2,32 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-05
+
+- **ai**：231 → 233（+2）
+  - 新增：DOMAIN-SUFFIX,openaimerge.com, DOMAIN-SUFFIX,searchgpt.com
+- **ai-openai**：20 → 22（+2）
+  - 新增：DOMAIN-SUFFIX,openaimerge.com, DOMAIN-SUFFIX,searchgpt.com
+- **cn-ip**：6255 → 6267（+12）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3432 → 3419（-13）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-ads**：38974 → 38997（+23）
+  - 新增：DOMAIN-SUFFIX,112.news, DOMAIN-SUFFIX,ad287.com, DOMAIN-SUFFIX,algorbid.com, DOMAIN-SUFFIX,archive-digger.com, DOMAIN-SUFFIX,archonph.com, DOMAIN-SUFFIX,clear-vine.com, DOMAIN-SUFFIX,clicks2.com, DOMAIN-SUFFIX,d2k9e2m2.aacdn.net …
+  - 删除：DOMAIN-SUFFIX,echo.teasernet.ru
+- **reject-malware**：19450 → 19725（+275）
+  - 新增：DOMAIN-SUFFIX,1.117.74.144, DOMAIN-SUFFIX,1.15.82.253, DOMAIN-SUFFIX,100.10.4.107, DOMAIN-SUFFIX,101.200.72.6, DOMAIN-SUFFIX,101.35.137.250, DOMAIN-SUFFIX,101.37.167.149, DOMAIN-SUFFIX,101.42.255.92, DOMAIN-SUFFIX,102.204.223.218 …
+  - 删除：DOMAIN-SUFFIX,101.133.225.51, DOMAIN-SUFFIX,103.111.23.14, DOMAIN-SUFFIX,103.18.13.1, DOMAIN-SUFFIX,105.184.42.145, DOMAIN-SUFFIX,105.224.37.110, DOMAIN-SUFFIX,106.40.242.20, DOMAIN-SUFFIX,110.39.41.202, DOMAIN-SUFFIX,110.4.13.252 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40225 | 79895 | 99620 |
+| overseas | 18149 | 57819 | 77544 |
+| overseas-return | 17011 | 56681 | 76406 |
+| cn-mainland-lite | 13555 | 53225 | 72950 |
+
 ## 2026-12-03
 
 - **cn**：6298 → 6310（+12）
