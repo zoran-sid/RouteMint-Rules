@@ -2,6 +2,30 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-07
+
+- **cn-ip**：6266 → 6262（-4）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3415 → 3412（-3）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-ads**：39006 → 39060（+54）
+  - 新增：DOMAIN-SUFFIX,ad.stuffserve.me, DOMAIN-SUFFIX,ads.bizwd.net, DOMAIN-SUFFIX,agtcmuohbt.in, DOMAIN-SUFFIX,becostnaim.cyou, DOMAIN-SUFFIX,bellesae.com, DOMAIN-SUFFIX,chelaepentrit.click, DOMAIN-SUFFIX,deslimecestuy.click, DOMAIN-SUFFIX,dewaxeyrir.cfd …
+  - 删除：DOMAIN-SUFFIX,prebid.setupad.io
+- **reject-malware**：19830 → 19836（+6）
+  - 新增：DOMAIN-SUFFIX,102.36.158.117, DOMAIN-SUFFIX,103.110.19.60, DOMAIN-SUFFIX,103.247.164.242, DOMAIN-SUFFIX,103.83.145.186, DOMAIN-SUFFIX,105.154.106.213, DOMAIN-SUFFIX,105.156.76.25, DOMAIN-SUFFIX,105.184.91.154, DOMAIN-SUFFIX,105.224.24.252 …
+  - 删除：DOMAIN-SUFFIX,1.61.151.195, DOMAIN-SUFFIX,101.108.253.190, DOMAIN-SUFFIX,101.108.6.60, DOMAIN-SUFFIX,103.18.13.54, DOMAIN-SUFFIX,104.219.248.200, DOMAIN-SUFFIX,104.250.238.131, DOMAIN-SUFFIX,105.156.250.235, DOMAIN-SUFFIX,105.184.113.151 …
+- **reject-tracker**：673 → 674（+1）
+  - 新增：DOMAIN-SUFFIX,tray.com.br
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40219 | 79953 | 99789 |
+| overseas | 18137 | 57871 | 77707 |
+| overseas-return | 16999 | 56733 | 76569 |
+| cn-mainland-lite | 13550 | 53284 | 73120 |
+
 ## 2026-12-06
 
 - **cn-ip**：6267 → 6266（-1）
