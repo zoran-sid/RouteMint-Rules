@@ -2,6 +2,28 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-10
+
+- **ai**：233 → 235（+2）
+  - 新增：DOMAIN-SUFFIX,qwen.ai, DOMAIN-SUFFIX,qwenlm.ai
+- **ai-others**：171 → 173（+2）
+  - 新增：DOMAIN-SUFFIX,qwen.ai, DOMAIN-SUFFIX,qwenlm.ai
+- **cn**：6310 → 6309（-1）
+  - 新增：DOMAIN-SUFFIX,qingtingfm.com
+  - 删除：DOMAIN-SUFFIX,qwen.ai, DOMAIN-SUFFIX,qwenlm.ai
+- **reject-ads**：40466 → 40472（+6）
+  - 新增：DOMAIN-SUFFIX,ad-cdn.qingting.fm, DOMAIN-SUFFIX,ad-cdn.qtfm.cn, DOMAIN-SUFFIX,ad.qingting.fm, DOMAIN-SUFFIX,ad.qtfm.cn, DOMAIN-SUFFIX,adlaunch.qingting.fm, DOMAIN-SUFFIX,adlaunch.qtfm.cn
+- **reject-malware**：19981 → 20074（+93）
+  - 新增：DOMAIN-SUFFIX,1.70.76.126, DOMAIN-SUFFIX,101.51.148.76, DOMAIN-SUFFIX,102.135.110.39, DOMAIN-SUFFIX,102.220.163.30, DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,103.76.59.177, DOMAIN-SUFFIX,105.155.51.33, DOMAIN-SUFFIX,105.155.59.49 …
+  - 删除：DOMAIN-SUFFIX,101.108.69.64, DOMAIN-SUFFIX,101.109.243.108, DOMAIN-SUFFIX,101.255.92.202, DOMAIN-SUFFIX,101.74.52.251, DOMAIN-SUFFIX,101.99.76.207, DOMAIN-SUFFIX,103.101.85.165, DOMAIN-SUFFIX,103.101.85.173, DOMAIN-SUFFIX,103.123.98.220 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40222 | 81368 | 101442 |
+| overseas | 18140 | 59286 | 79360 |
+| overseas-return | 17002 | 58148 | 78222 |
+| cn-mainland-lite | 13549 | 54695 | 74769 |
+
 ## 2026-12-09
 
 - **cn-ip**：6270 → 6260（-10）
