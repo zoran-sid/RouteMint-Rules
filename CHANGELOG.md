@@ -2,6 +2,30 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-11
+
+- **cn-ip**：6260 → 6230（-30）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3416 → 3423（+7）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-ads**：40472 → 40613（+141）
+  - 新增：DOMAIN-SUFFIX,07c225f3.online, DOMAIN-SUFFIX,2ktraffic.com, DOMAIN-SUFFIX,52bba41f4c0e048df22235447f6050b1.r2.cloudflarestorage.com, DOMAIN-SUFFIX,7zew4rv5fvpp4f.cfd, DOMAIN-SUFFIX,aboardyahoo.com, DOMAIN-SUFFIX,adone.yicha.jp, DOMAIN-SUFFIX,aforenowpear.com, DOMAIN-SUFFIX,ahuramazda.org …
+  - 删除：DOMAIN-SUFFIX,fb.html-load.com, DOMAIN-SUFFIX,sng.link, DOMAIN-SUFFIX,stg.html-load.com
+- **reject-malware**：20074 → 20212（+138）
+  - 新增：DOMAIN-SUFFIX,101.23.120.174, DOMAIN-SUFFIX,103.26.104.209, DOMAIN-SUFFIX,104.234.124.191, DOMAIN-SUFFIX,105.184.135.115, DOMAIN-SUFFIX,105.198.0.22, DOMAIN-SUFFIX,105.224.192.172, DOMAIN-SUFFIX,105.224.33.129, DOMAIN-SUFFIX,106.110.208.133 …
+  - 删除：DOMAIN-SUFFIX,0akw8w.com, DOMAIN-SUFFIX,101.108.8.2, DOMAIN-SUFFIX,105.184.213.176, DOMAIN-SUFFIX,105.186.220.180, DOMAIN-SUFFIX,105.186.95.116, DOMAIN-SUFFIX,105.187.32.75, DOMAIN-SUFFIX,109.25.123.70, DOMAIN-SUFFIX,112.248.105.114 …
+- **reject-tracker**：674 → 677（+3）
+  - 新增：DOMAIN-SUFFIX,onetext.com, DOMAIN-SUFFIX,quikly.com, DOMAIN-SUFFIX,revenuehero.io
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40199 | 81489 | 101701 |
+| overseas | 18117 | 59407 | 79619 |
+| overseas-return | 16979 | 58269 | 78481 |
+| cn-mainland-lite | 13519 | 54809 | 75021 |
+
 ## 2026-12-10
 
 - **ai**：233 → 235（+2）
