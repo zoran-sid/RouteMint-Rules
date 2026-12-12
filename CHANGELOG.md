@@ -2,6 +2,29 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-12
+
+- **ai**：235 → 243（+8）
+  - 新增：DOMAIN,aicode.clients.google.com, DOMAIN,aicode.clients6.google.com, DOMAIN,alkalicore-pa.clients.google.com, DOMAIN,alkalimakersuite-pa.clients.google.com, DOMAIN,antigravity.static.usercontent.goog, DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com, DOMAIN-SUFFIX,antigravity.google.com, DOMAIN-SUFFIX,qwen.com
+- **ai-others**：173 → 181（+8）
+  - 新增：DOMAIN,aicode.clients.google.com, DOMAIN,aicode.clients6.google.com, DOMAIN,alkalicore-pa.clients.google.com, DOMAIN,alkalimakersuite-pa.clients.google.com, DOMAIN,antigravity.static.usercontent.goog, DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com, DOMAIN-SUFFIX,antigravity.google.com, DOMAIN-SUFFIX,qwen.com
+- **cn-ip**：6230 → 6226（-4）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3423 → 3422（-1）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-malware**：20212 → 20275（+63）
+  - 新增：DOMAIN-SUFFIX,100.70.39.100, DOMAIN-SUFFIX,101.108.64.49, DOMAIN-SUFFIX,103.187.199.91, DOMAIN-SUFFIX,103.26.82.49, DOMAIN-SUFFIX,103.76.85.17, DOMAIN-SUFFIX,103.96.96.35, DOMAIN-SUFFIX,105.186.160.138, DOMAIN-SUFFIX,105.224.108.158 …
+  - 删除：DOMAIN-SUFFIX,1.2.185.92, DOMAIN-SUFFIX,101.108.9.4, DOMAIN-SUFFIX,101.200.220.118, DOMAIN-SUFFIX,103.173.173.98, DOMAIN-SUFFIX,103.252.90.105, DOMAIN-SUFFIX,104.238.34.222, DOMAIN-SUFFIX,105.184.139.80, DOMAIN-SUFFIX,105.184.158.225 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40202 | 81492 | 101767 |
+| overseas | 18120 | 59410 | 79685 |
+| overseas-return | 16982 | 58272 | 78547 |
+| cn-mainland-lite | 13523 | 54813 | 75088 |
+
 ## 2026-12-11
 
 - **cn-ip**：6260 → 6230（-30）
