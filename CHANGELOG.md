@@ -2,6 +2,25 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-13
+
+- **cn-ip6**：3422 → 3421（-1）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-ads**：40613 → 40659（+46）
+  - 新增：DOMAIN-SUFFIX,48ii3ig63puv3plz.cfd, DOMAIN-SUFFIX,ad.alpham.co.kr, DOMAIN-SUFFIX,aeonialblouses.rest, DOMAIN-SUFFIX,airsomelarger.cyou, DOMAIN-SUFFIX,api.doem-0tpdlqj.com, DOMAIN-SUFFIX,arctiumplunger.com, DOMAIN-SUFFIX,bashirian.biz, DOMAIN-SUFFIX,boroka.org …
+  - 删除：DOMAIN-SUFFIX,html-load.cc, DOMAIN-SUFFIX,html-load.com
+- **reject-malware**：20275 → 20332（+57）
+  - 新增：DOMAIN-SUFFIX,0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com, DOMAIN-SUFFIX,101.200.220.118, DOMAIN-SUFFIX,103.110.22.67, DOMAIN-SUFFIX,103.26.82.213, DOMAIN-SUFFIX,105.186.109.53, DOMAIN-SUFFIX,105.224.240.109, DOMAIN-SUFFIX,105.224.57.67, DOMAIN-SUFFIX,106.14.58.169 …
+  - 删除：DOMAIN-SUFFIX,101.108.149.184, DOMAIN-SUFFIX,103.120.63.69, DOMAIN-SUFFIX,103.76.59.177, DOMAIN-SUFFIX,105.184.11.78, DOMAIN-SUFFIX,105.184.25.143, DOMAIN-SUFFIX,105.186.143.114, DOMAIN-SUFFIX,105.186.213.188, DOMAIN-SUFFIX,105.186.237.172 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40201 | 81537 | 101869 |
+| overseas | 18119 | 59455 | 79787 |
+| overseas-return | 16981 | 58317 | 78649 |
+| cn-mainland-lite | 13523 | 54859 | 75191 |
+
 ## 2026-12-12
 
 - **ai**：235 → 243（+8）
