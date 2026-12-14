@@ -2,6 +2,21 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-14
+
+- **reject-ads**：40659 → 40680（+21）
+  - 新增：DOMAIN-SUFFIX,atlas5.co, DOMAIN-SUFFIX,bokeveryonegumming.com, DOMAIN-SUFFIX,cdn.l1native.com, DOMAIN-SUFFIX,claycandle.com, DOMAIN-SUFFIX,cougarblossom.com, DOMAIN-SUFFIX,dmpxs.com, DOMAIN-SUFFIX,doeeyeddear.com, DOMAIN-SUFFIX,eastcapelots.com …
+- **reject-malware**：20332 → 20380（+48）
+  - 新增：DOMAIN-SUFFIX,1.171.41.66, DOMAIN-SUFFIX,100.70.245.146, DOMAIN-SUFFIX,103.213.112.98, DOMAIN-SUFFIX,103.39.78.45, DOMAIN-SUFFIX,103.76.59.177, DOMAIN-SUFFIX,105.184.206.146, DOMAIN-SUFFIX,105.186.173.128, DOMAIN-SUFFIX,105.186.99.58 …
+  - 删除：DOMAIN-SUFFIX,101.85.133.18, DOMAIN-SUFFIX,103.79.185.121, DOMAIN-SUFFIX,103.86.86.244, DOMAIN-SUFFIX,105.186.184.139, DOMAIN-SUFFIX,105.186.221.48, DOMAIN-SUFFIX,105.225.90.213, DOMAIN-SUFFIX,106.254.250.98, DOMAIN-SUFFIX,109.108.36.153 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40201 | 81558 | 101938 |
+| overseas | 18119 | 59476 | 79856 |
+| overseas-return | 16981 | 58338 | 78718 |
+| cn-mainland-lite | 13523 | 54880 | 75260 |
+
 ## 2026-12-13
 
 - **cn-ip6**：3422 → 3421（-1）
