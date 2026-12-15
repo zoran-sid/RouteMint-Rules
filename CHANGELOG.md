@@ -2,6 +2,40 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-15
+
+- **ai**：243 → 245（+2）
+  - 新增：DOMAIN-SUFFIX,g.ai, DOMAIN-SUFFIX,undetectable.ai
+- **ai-others**：181 → 183（+2）
+  - 新增：DOMAIN-SUFFIX,g.ai, DOMAIN-SUFFIX,undetectable.ai
+- **cn**：6309 → 6308（-1）
+  - 删除：DOMAIN-SUFFIX,900.la
+- **cn-ip**：6226 → 6268（+42）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3421 → 3425（+4）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **proxy**：18356 → 18364（+8）
+  - 新增：DOMAIN-SUFFIX,alfabank.sale, DOMAIN-SUFFIX,t-static-wv.ru, DOMAIN-SUFFIX,tb.ru, DOMAIN-SUFFIX,timeweb.org, DOMAIN-SUFFIX,tw1.ru, DOMAIN-SUFFIX,tw1.su, DOMAIN-SUFFIX,twc1.net, DOMAIN-SUFFIX,webtm.ru
+- **reject-ads**：40680 → 40803（+123）
+  - 新增：DOMAIN-SUFFIX,06c1e78476.d5b93f5cc6.com, DOMAIN-SUFFIX,14912224a7.48328f40df.com, DOMAIN-SUFFIX,1ad397fd59.10b68222ab.com, DOMAIN-SUFFIX,1eca9d5aef.37311d8f46.com, DOMAIN-SUFFIX,20cc829ee5.6b5a22a28f.com, DOMAIN-SUFFIX,23e7560cb7.7d7678297c.com, DOMAIN-SUFFIX,2ab71df24a.69bf22a94d.com, DOMAIN-SUFFIX,2we.tewhwj7745futl2tele7yfqoo4.cfd …
+  - 删除：DOMAIN-SUFFIX,00d3f0bb66.ddd1cb4508.com, DOMAIN-SUFFIX,00ef400e98.3a1ebd5d26.com, DOMAIN-SUFFIX,12454f109f.69b22afb80.com, DOMAIN-SUFFIX,152a3793ce.9e031f589f.com, DOMAIN-SUFFIX,1b055640f0.9ab8ff816c.com, DOMAIN-SUFFIX,2716de5c33.9e1b47e1b9.com, DOMAIN-SUFFIX,33bbaf45e4.f9fd639740.com, DOMAIN-SUFFIX,35b51a2474.5ac36d146b.com …
+- **reject-malware**：20380 → 20324（-56）
+  - 新增：DOMAIN-SUFFIX,100.10.1.176, DOMAIN-SUFFIX,101.29.17.211, DOMAIN-SUFFIX,102.135.110.21, DOMAIN-SUFFIX,102.203.200.213, DOMAIN-SUFFIX,103.114.162.51, DOMAIN-SUFFIX,103.82.120.154, DOMAIN-SUFFIX,105.184.146.181, DOMAIN-SUFFIX,105.184.220.67 …
+  - 删除：DOMAIN-SUFFIX,101.108.15.52, DOMAIN-SUFFIX,101.108.77.202, DOMAIN-SUFFIX,101.108.96.80, DOMAIN-SUFFIX,103.196.161.144, DOMAIN-SUFFIX,105.157.20.136, DOMAIN-SUFFIX,105.184.17.134, DOMAIN-SUFFIX,105.184.187.73, DOMAIN-SUFFIX,105.186.160.251 …
+- **reject-tracker**：677 → 678（+1）
+  - 新增：DOMAIN-SUFFIX,maestra.io
+- **youtube**：177 → 178（+1）
+  - 新增：DOMAIN-SUFFIX,youtube-3rd-party.com
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40257 | 81738 | 102062 |
+| overseas | 18167 | 59648 | 79972 |
+| overseas-return | 17028 | 58509 | 78833 |
+| cn-mainland-lite | 13566 | 55047 | 75371 |
+
 ## 2026-12-14
 
 - **reject-ads**：40659 → 40680（+21）
