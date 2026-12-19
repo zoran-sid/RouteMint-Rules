@@ -1,10 +1,12 @@
 id: steam-direct
+drop_guard: false
 meta:
   description: Steam 登录、连接管理、API 与客户端服务
   strategy: "🎯 全球直连"
   notes: |
     同步 Steam 域名，放在商店/社区代理例外之后、通用代理之前。
     商店和社区的域名由优先的 game-platform 规则接管；其余 Steam 服务直连。
+    官方 Steam CM 目录的服务器地址会动态调整，不参与规则数量突降保护；域名与 IP 覆盖仍由路由测试检查。
 include:
   - upstream: v2fly-dlc
     categories: [steam]

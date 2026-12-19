@@ -76,6 +76,7 @@ def test_overseas_domestic_services_and_netdisk_cloud_cdns_are_explicitly_direct
 def test_steam_cm_pure_ip_connections_are_direct(built, preset_map):
     import ipaddress
     addresses = built.categories["steam-direct"].ip_rules
+    assert not built.categories["steam-direct"].spec.drop_guard
     assert addresses, "Official Steam CM server IPs are required"
     target = str(ipaddress.ip_network(addresses[0].value).network_address)
     for preset in preset_map.values():
