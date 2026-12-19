@@ -2,6 +2,41 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-19
+
+- **ai**：245 → 252（+7）
+  - 新增：DOMAIN-SUFFIX,lovable.app, DOMAIN-SUFFIX,lovableproject.com, DOMAIN-SUFFIX,openaifoundation.org, DOMAIN-SUFFIX,suno.ai, DOMAIN-SUFFIX,tabbit.ai, DOMAIN-SUFFIX,v0.app, DOMAIN-SUFFIX,v0.dev
+- **ai-openai**：22 → 23（+1）
+  - 新增：DOMAIN-SUFFIX,openaifoundation.org
+- **ai-others**：183 → 189（+6）
+  - 新增：DOMAIN-SUFFIX,lovable.app, DOMAIN-SUFFIX,lovableproject.com, DOMAIN-SUFFIX,suno.ai, DOMAIN-SUFFIX,tabbit.ai, DOMAIN-SUFFIX,v0.app, DOMAIN-SUFFIX,v0.dev
+- **cn**：6308 → 6313（+5）
+  - 新增：DOMAIN-SUFFIX,appmiaoda.com, DOMAIN-SUFFIX,flashcat.cloud, DOMAIN-SUFFIX,flashduty.com, DOMAIN-SUFFIX,moark.com, DOMAIN-SUFFIX,tabbit.com
+- **cn-ip**：6268 → 6237（-31）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3425 → 3434（+9）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **proxy**：18364 → 18371（+7）
+  - 新增：DOMAIN-SUFFIX,goq.co.jp, DOMAIN-SUFFIX,goqsystem.com, DOMAIN-SUFFIX,shadcn.com, DOMAIN-SUFFIX,turborepo.dev, DOMAIN-SUFFIX,v0.com, DOMAIN-SUFFIX,vercel-insights.com, DOMAIN-SUFFIX,vercel-storage.com
+- **reject-ads**：40803 → 40840（+37）
+  - 新增：DOMAIN-SUFFIX,1jvq7rk6wqg2mzq6jnimmntmut.cfd, DOMAIN-SUFFIX,asaronbelight.qpon, DOMAIN-SUFFIX,assetproxy-raw.done-63.workers.dev, DOMAIN-SUFFIX,auri-velle.com, DOMAIN-SUFFIX,awinkzygenid.cfd, DOMAIN-SUFFIX,belatedexternal.com, DOMAIN-SUFFIX,bwusgcsnoaxou.online, DOMAIN-SUFFIX,callidrant.rest …
+  - 删除：DOMAIN-SUFFIX,gw.laxatorsecs.cyou
+- **reject-malware**：20324 → 20774（+450）
+  - 新增：DOMAIN-SUFFIX,0utpusetup.tos-cn-shanghai.volces.com, DOMAIN-SUFFIX,0water.tattoo, DOMAIN-SUFFIX,101.21.9.93, DOMAIN-SUFFIX,101.53.224.132, DOMAIN-SUFFIX,102.204.222.109, DOMAIN-SUFFIX,102.204.222.117, DOMAIN-SUFFIX,102.204.222.27, DOMAIN-SUFFIX,102.220.163.178 …
+  - 删除：DOMAIN-SUFFIX,1.70.76.88, DOMAIN-SUFFIX,100.1.84.193, DOMAIN-SUFFIX,101.108.5.0, DOMAIN-SUFFIX,101.108.60.81, DOMAIN-SUFFIX,101.53.225.48, DOMAIN-SUFFIX,101.53.228.21, DOMAIN-SUFFIX,103.152.141.10, DOMAIN-SUFFIX,103.186.77.95 …
+- **steam-direct**：122 → 66（-56）
+  - 新增：IP-CIDR,103.10.124.122/32, IP-CIDR,103.10.125.24/32, IP-CIDR,103.28.54.165/32, IP-CIDR,146.66.152.39/32, IP-CIDR,155.133.224.22/32, IP-CIDR,155.133.227.34/32, IP-CIDR,155.133.248.38/32, IP-CIDR,162.254.192.101/32 …
+  - 删除：IP-CIDR,103.10.124.122/31,no-resolve, IP-CIDR,103.10.124.124/31,no-resolve, IP-CIDR,103.10.125.24/32,no-resolve, IP-CIDR,103.10.125.42/32,no-resolve, IP-CIDR,103.28.54.162/32,no-resolve, IP-CIDR,103.28.54.165/32,no-resolve, IP-CIDR,103.28.54.169/32,no-resolve, IP-CIDR,103.28.54.171/32,no-resolve …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40198 | 81716 | 102490 |
+| overseas | 18101 | 59619 | 80393 |
+| overseas-return | 16962 | 58480 | 79254 |
+| cn-mainland-lite | 13491 | 55009 | 75783 |
+
 ## 2026-12-15
 
 - **ai**：243 → 245（+2）
