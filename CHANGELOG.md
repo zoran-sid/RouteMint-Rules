@@ -2,6 +2,29 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-22
+
+- **cn-ip**：6244 → 6237（-7）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3480 → 3434（-46）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:256::/32,no-resolve, IP-CIDR6,2001:4438::/32,no-resolve, IP-CIDR6,2001:4510::/29,no-resolve, IP-CIDR6,2001:678:12b8::/48,no-resolve, IP-CIDR6,2001:678:12c4::/48,no-resolve …
+- **proxy**：18379 → 18380（+1）
+  - 新增：DOMAIN-SUFFIX,volna.top
+- **reject-ads**：40840 → 40846（+6）
+  - 新增：DOMAIN-SUFFIX,clovehall.com, DOMAIN-SUFFIX,edaukooru.net, DOMAIN-SUFFIX,freshoutlook.net, DOMAIN-SUFFIX,muleoutlaw.com, DOMAIN-SUFFIX,truescuba.com, DOMAIN-SUFFIX,wentasunder.com
+- **reject-malware**：21121 → 21231（+110）
+  - 新增：DOMAIN-SUFFIX,0089.mywbe3.com, DOMAIN-SUFFIX,07tjx8ho6pnr7.s3.ap-south-1.amazonaws.com, DOMAIN-SUFFIX,1.62.87.122, DOMAIN-SUFFIX,101.3.45.22, DOMAIN-SUFFIX,102.184.151.56, DOMAIN-SUFFIX,103.123.98.220, DOMAIN-SUFFIX,103.129.181.200, DOMAIN-SUFFIX,103.180.241.200 …
+  - 删除：DOMAIN-SUFFIX,0.232.205.92.host.secureserver.net, DOMAIN-SUFFIX,1.23.99.116, DOMAIN-SUFFIX,102.220.161.39, DOMAIN-SUFFIX,103.168.67.55, DOMAIN-SUFFIX,103.18.13.63, DOMAIN-SUFFIX,103.226.249.227, DOMAIN-SUFFIX,105.184.100.224, DOMAIN-SUFFIX,105.184.83.103 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40232 | 81756 | 102987 |
+| overseas | 18126 | 59650 | 80881 |
+| overseas-return | 16987 | 58511 | 79742 |
+| cn-mainland-lite | 13516 | 55040 | 76271 |
+
 ## 2026-12-20
 
 - **ai**：252 → 253（+1）
