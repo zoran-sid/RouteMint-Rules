@@ -1,0 +1,22 @@
+# 变更日志
+
+由每日构建自动生成。只记录规则层面的变化，格式变化不计。
+
+## 2026-12-22
+
+- **cn-ip**：6237 → 6240（+3）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3434 → 3432（-2）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-malware**：21231 → 21290（+59）
+  - 新增：DOMAIN-SUFFIX,0.guoguo.one, DOMAIN-SUFFIX,1.70.76.114, DOMAIN-SUFFIX,100.10.5.55, DOMAIN-SUFFIX,102.220.162.222, DOMAIN-SUFFIX,103.159.221.33, DOMAIN-SUFFIX,105.186.227.249, DOMAIN-SUFFIX,106b.com, DOMAIN-SUFFIX,109.248.235.88 …
+  - 删除：DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,104.168.147.8, DOMAIN-SUFFIX,105.184.7.4, DOMAIN-SUFFIX,105.186.127.175, DOMAIN-SUFFIX,105.186.248.189, DOMAIN-SUFFIX,105.186.80.120, DOMAIN-SUFFIX,105.224.253.231, DOMAIN-SUFFIX,110.86.160.97 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40233 | 81757 | 103047 |
+| overseas | 18127 | 59651 | 80941 |
+| overseas-return | 16988 | 58512 | 79802 |
+| cn-mainland-lite | 13519 | 55043 | 76333 |
