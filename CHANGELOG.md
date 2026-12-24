@@ -1,0 +1,69 @@
+# 变更日志
+
+由每日构建自动生成。只记录规则层面的变化，格式变化不计。
+
+## 2026-12-24
+
+- **ai**：253 → 256（+3）
+  - 新增：DOMAIN,aicode.googleapis.com, DOMAIN,aida.googleapis.com, DOMAIN,aisandbox-pa.googleapis.com, DOMAIN,alkalimakersuiteapplets.pa.clients.google.com, DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com, DOMAIN,geller-pa.googleapis.com, DOMAIN,labstailwind.pa.googleapis.com, DOMAIN,proactivebackend-pa.googleapis.com …
+  - 删除：DOMAIN,ai.google.dev, DOMAIN-SUFFIX,aicode.googleapis.com, DOMAIN-SUFFIX,aida.googleapis.com, DOMAIN-SUFFIX,aisandbox-pa.googleapis.com, DOMAIN-SUFFIX,geller-pa.googleapis.com, DOMAIN-SUFFIX,labstailwind.pa.googleapis.com, DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com, DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+- **ai-others**：190 → 193（+3）
+  - 新增：DOMAIN,aicode.googleapis.com, DOMAIN,aida.googleapis.com, DOMAIN,aisandbox-pa.googleapis.com, DOMAIN,alkalimakersuiteapplets.pa.clients.google.com, DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com, DOMAIN,geller-pa.googleapis.com, DOMAIN,labstailwind.pa.googleapis.com, DOMAIN,proactivebackend-pa.googleapis.com …
+  - 删除：DOMAIN,ai.google.dev, DOMAIN-SUFFIX,aicode.googleapis.com, DOMAIN-SUFFIX,aida.googleapis.com, DOMAIN-SUFFIX,aisandbox-pa.googleapis.com, DOMAIN-SUFFIX,geller-pa.googleapis.com, DOMAIN-SUFFIX,labstailwind.pa.googleapis.com, DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com, DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+- **cn-ip**：6238 → 6236（-2）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3432 → 3431（-1）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **proxy**：18380 → 18385（+5）
+  - 新增：DOMAIN-SUFFIX,binancefuture.com, DOMAIN-SUFFIX,delta-dubbing.online, DOMAIN-SUFFIX,reddituploads.com, DOMAIN-SUFFIX,vercel-analytics.com, DOMAIN-SUFFIX,vercel.link
+- **reject-malware**：21399 → 21429（+30）
+  - 新增：DOMAIN-SUFFIX,1.52.153.72, DOMAIN-SUFFIX,100.10.0.233, DOMAIN-SUFFIX,101.200.220.118, DOMAIN-SUFFIX,101.53.233.13, DOMAIN-SUFFIX,103.19.50.37, DOMAIN-SUFFIX,103.226.124.232, DOMAIN-SUFFIX,103.26.83.41, DOMAIN-SUFFIX,104.233.0.22 …
+  - 删除：DOMAIN-SUFFIX,10.185.202.64.host.secureserver.net, DOMAIN-SUFFIX,102.23.89.5, DOMAIN-SUFFIX,103.123.98.220, DOMAIN-SUFFIX,103.152.101.248, DOMAIN-SUFFIX,103.156.176.162, DOMAIN-SUFFIX,103.161.232.74, DOMAIN-SUFFIX,104.168.70.171, DOMAIN-SUFFIX,105.184.105.234 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40236 | 81764 | 103193 |
+| overseas | 18125 | 59653 | 81082 |
+| overseas-return | 16986 | 58514 | 79943 |
+| cn-mainland-lite | 13518 | 55046 | 76475 |
+
+## 2026-12-23
+
+- **cn-ip**：6240 → 6238（-2）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **reject-ads**：40846 → 40847（+1）
+  - 新增：DOMAIN-SUFFIX,capablescarf.me
+- **reject-malware**：21290 → 21399（+109）
+  - 新增：DOMAIN-SUFFIX,1.58.121.252, DOMAIN-SUFFIX,1.62.227.18, DOMAIN-SUFFIX,102.135.110.145, DOMAIN-SUFFIX,102.135.110.31, DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,103.240.211.121, DOMAIN-SUFFIX,103.66.148.217, DOMAIN-SUFFIX,103.71.99.178 …
+  - 删除：DOMAIN-SUFFIX,101.109.176.166, DOMAIN-SUFFIX,101.109.207.137, DOMAIN-SUFFIX,101.109.238.4, DOMAIN-SUFFIX,101.200.220.118, DOMAIN-SUFFIX,101.205.70.39, DOMAIN-SUFFIX,102.182.212.12, DOMAIN-SUFFIX,103.226.124.232, DOMAIN-SUFFIX,105.184.83.252 …
+- **reject-tracker**：678 → 681（+3）
+  - 新增：DOMAIN-SUFFIX,humanz.com, DOMAIN-SUFFIX,timwe.com, DOMAIN-SUFFIX,timwetech.com
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40231 | 81759 | 103158 |
+| overseas | 18125 | 59653 | 81052 |
+| overseas-return | 16986 | 58514 | 79913 |
+| cn-mainland-lite | 13517 | 55045 | 76444 |
+
+## 2026-12-22
+
+- **cn-ip**：6237 → 6240（+3）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3434 → 3432（-2）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-malware**：21231 → 21290（+59）
+  - 新增：DOMAIN-SUFFIX,0.guoguo.one, DOMAIN-SUFFIX,1.70.76.114, DOMAIN-SUFFIX,100.10.5.55, DOMAIN-SUFFIX,102.220.162.222, DOMAIN-SUFFIX,103.159.221.33, DOMAIN-SUFFIX,105.186.227.249, DOMAIN-SUFFIX,106b.com, DOMAIN-SUFFIX,109.248.235.88 …
+  - 删除：DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,104.168.147.8, DOMAIN-SUFFIX,105.184.7.4, DOMAIN-SUFFIX,105.186.127.175, DOMAIN-SUFFIX,105.186.248.189, DOMAIN-SUFFIX,105.186.80.120, DOMAIN-SUFFIX,105.224.253.231, DOMAIN-SUFFIX,110.86.160.97 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40233 | 81757 | 103047 |
+| overseas | 18127 | 59651 | 80941 |
+| overseas-return | 16988 | 58512 | 79802 |
+| cn-mainland-lite | 13519 | 55043 | 76333 |
