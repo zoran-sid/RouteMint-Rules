@@ -2,6 +2,40 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-28
+
+- **ai**：256 → 258（+2）
+  - 新增：DOMAIN,stitch.googleapis.com, DOMAIN-SUFFIX,stitch.google.com
+- **ai-others**：193 → 195（+2）
+  - 新增：DOMAIN,stitch.googleapis.com, DOMAIN-SUFFIX,stitch.google.com
+- **cn-ip**：6244 → 6240（-4）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3425 → 3430（+5）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **proxy**：18385 → 18386（+1）
+  - 新增：DOMAIN-SUFFIX,v2ex.pro
+- **reject-ads**：40847 → 41322（+475）
+  - 新增：DOMAIN-SUFFIX,04ed8ad350.5927766685.com, DOMAIN-SUFFIX,0519059720.2a2747444a.com, DOMAIN-SUFFIX,1.97lntwr738952z22up2198g.cyou, DOMAIN-SUFFIX,1.eo145lzbx5hw2wpq.cfd, DOMAIN-SUFFIX,1.t9v34p4etn95r9exc7ep.cyou, DOMAIN-SUFFIX,13uezuu5b.rpf9koe6k15rru.cfd, DOMAIN-SUFFIX,15d01af175.a1c955f039.com, DOMAIN-SUFFIX,15xy22841.rzg477k2ykex43.cfd …
+  - 删除：DOMAIN-SUFFIX,0bd426eab7.13728c1810.com, DOMAIN-SUFFIX,0d007b9ed4.e091049a84.com, DOMAIN-SUFFIX,0d34238250.42299b10ef.com, DOMAIN-SUFFIX,10f08b9ab4.d033093f1f.com, DOMAIN-SUFFIX,18cfe73bfa.800482112b.com, DOMAIN-SUFFIX,20cf12ac8e.de2bdad928.com, DOMAIN-SUFFIX,288a224bc3.ee2b93a3a4.com, DOMAIN-SUFFIX,2c15e32f3f.7d6958cb00.com …
+- **reject-malware**：21797 → 22016（+219）
+  - 新增：DOMAIN-SUFFIX,1.71.249.133, DOMAIN-SUFFIX,100.10.5.115, DOMAIN-SUFFIX,101.108.4.183, DOMAIN-SUFFIX,103.25.81.230, DOMAIN-SUFFIX,104.105.204.49, DOMAIN-SUFFIX,105.158.34.186, DOMAIN-SUFFIX,105.184.137.174, DOMAIN-SUFFIX,105.184.206.167 …
+  - 删除：DOMAIN-SUFFIX,101.109.81.93, DOMAIN-SUFFIX,101.29.42.96, DOMAIN-SUFFIX,103.166.103.151, DOMAIN-SUFFIX,103.18.254.193, DOMAIN-SUFFIX,105.184.120.70, DOMAIN-SUFFIX,105.184.254.66, DOMAIN-SUFFIX,105.184.76.93, DOMAIN-SUFFIX,105.184.91.132 …
+- **telegram**：31 → 32（+1）
+  - 新增：DOMAIN-SUFFIX,stel.com, IP-CIDR,149.154.160.0/20, IP-CIDR,185.76.151.0/24, IP-CIDR,91.108.16.0/21, IP-CIDR,91.108.4.0/22, IP-CIDR,91.108.56.0/22, IP-CIDR,91.108.8.0/21, IP-CIDR6,2001:67c:4e8::/48 …
+  - 删除：IP-CIDR,149.154.160.0/20,no-resolve, IP-CIDR,185.76.151.0/24,no-resolve, IP-CIDR,91.108.16.0/21,no-resolve, IP-CIDR,91.108.4.0/22,no-resolve, IP-CIDR,91.108.56.0/22,no-resolve, IP-CIDR,91.108.8.0/21,no-resolve, IP-CIDR6,2001:67c:4e8::/48,no-resolve, IP-CIDR6,2001:b28:f23c::/47,no-resolve …
+- **youtube**：178 → 193（+15）
+  - 新增：DOMAIN,jnn-pa.googleapis.com, DOMAIN,wide-youtube.l.google.com, DOMAIN,youtube-ui.l.google.com, DOMAIN,youtube.googleapis.com, DOMAIN,youtubeembeddedplayer.googleapis.com, DOMAIN,youtubei.googleapis.com, DOMAIN-SUFFIX,youtube.co.it, DOMAIN-SUFFIX,youtube.co.me …
+  - 删除：DOMAIN-SUFFIX,wide-youtube.l.google.com, DOMAIN-SUFFIX,youtube-ui.l.google.com, DOMAIN-SUFFIX,youtube.googleapis.com, DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com, DOMAIN-SUFFIX,youtubei.googleapis.com
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40260 | 82263 | 104279 |
+| overseas | 18147 | 60150 | 82166 |
+| overseas-return | 16993 | 58996 | 81012 |
+| cn-mainland-lite | 13526 | 55529 | 77545 |
+
 ## 2026-12-27
 
 - **cn-ip**：6243 → 6244（+1）
