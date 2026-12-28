@@ -293,6 +293,7 @@ def build_context(preset: Preset, tier: str, builds: dict, urls: dict, generated
         "providers": providers,
         "rule_entries": entries,
         "sr_rule_entries": sr_entries,
+        "shadowrocket_baidu_pan": builds["baidu-pan"].domain_rules if "baidu-pan" in categories else [],
         "dns_policy": dns_policy,
         "default_dns": default_dns,
         "bootstrap_dns": bootstrap_dns,

@@ -33,13 +33,33 @@ icmp-auto-reply = true
 {% endif %}
 {% endfor %}
 
+{% if shadowrocket_baidu_pan %}
+[Host]
+# 网盘和下载 CDN 用当前网络的 DNS。
+{% for rule in shadowrocket_baidu_pan %}
+{{ rule.value }} = server:system
+{% if rule.type == "DOMAIN-SUFFIX" %}
+*.{{ rule.value }} = server:system
+{% endif %}
+{% endfor %}
+
+{% endif %}
 [Rule]
 {% for entry in sr_rule_entries %}
-{% if entry.kind == "ruleset" %}
+{% if entry.kind == "ruleset" and entry.tag == "baidu-pan" %}
+# 百度网盘直连随配置更新，下载规则在导入后即可匹配。
+{% for rule in shadowrocket_baidu_pan %}
+{{ rule }},DIRECT
+{% endfor %}
+{% elif entry.kind == "ruleset" %}
 RULE-SET,{{ entry.list_url | replace(urls.jsdelivr ~ '@' ~ urls.branch, urls.raw ~ '/' ~ urls.branch) }},{{ entry.policy }}
 {% elif entry.kind == "inline" %}
 {{ entry.text }}
 {% else %}
+{% if mainland %}
+# 对已有目标地址且未匹配前面规则的连接，补充大陆 IP 直连。
+GEOIP,CN,DIRECT,no-resolve
+{% endif %}
 FINAL,{{ entry.policy }}
 {% endif %}
 {% endfor %}

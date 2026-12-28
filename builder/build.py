@@ -328,6 +328,10 @@ def build(
     render_xray(paths, presets, builds)
     if validate and mihomo_bin is None:
         violations.append("--validate requested but no mihomo binary was provided")
+    if validate:
+        for check in config_checks:
+            if not check["ok"]:
+                violations.append(f"config {check['file']}: validation failed: {check['output']}")
 
     manifest = {
         "schema": 1,
@@ -363,8 +367,6 @@ def build(
         ],
     }
 
-    manifest["files"] = _file_hashes(paths.dist)
-    write_manifest(paths.dist / "manifest.json", manifest)
     write_notices(paths.root / "THIRD_PARTY_NOTICES.md", upstreams.upstreams, urls["source_url"])
     for doc in (paths.root / "README.md", paths.root / "docs" / "architecture.md"):
         update_readme_table(doc, builds)
@@ -382,6 +384,8 @@ def build(
         generated_at=generated_at,
         liveness=liveness_report,
     )
+    manifest["files"] = _file_hashes(paths.dist)
+    write_manifest(paths.dist / "manifest.json", manifest)
     # Only rewrite the changelog when there is a previous release to diff
     # against (CI) or when the file does not exist yet.  Local dev builds then
     # never clobber the entry CI committed.
@@ -411,7 +415,7 @@ def build(
 def _file_hashes(root: Path) -> dict[str, dict]:
     files: dict[str, dict] = {}
     for path in sorted(root.rglob("*")):
-        if path.is_file():
+        if path.is_file() and path != root / "manifest.json":
             files[path.relative_to(root).as_posix()] = {
                 "sha256": _sha256(path),
                 "bytes": path.stat().st_size,

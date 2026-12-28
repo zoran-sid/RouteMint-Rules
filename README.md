@@ -202,6 +202,8 @@ Quantumult X 的候选组按订阅资源展开，导入后手动固定 AI、流�
 
 百度网盘除 `pan.baidu.com`、`baidupcs.com` 外，还覆盖 `baidubce.com`、`bcebos.com` 与百度 CDN 主域。海外模式显式包含国内域名、IPv4 与 IPv6 直连分类。
 
+小火箭配置内置百度网盘直连规则，下载域名用当前网络的 DNS。Mac 上更新并启用当前配置后，将「全局路由」设为「配置」，再重新开始下载。
+
 mihomo / sing-box 对 Steam 客户端、下载与网盘域名使用当前网络的本地 DNS；其他客户端使用所在地区的默认 DNS。这样下载连接使用本地出口，CDN 调度也尽量贴近当前位置。Steam 请将「设置 → 下载 → 下载地区」选为当前或邻近地区；具体服务器由游戏平台调度。[Steam 官方说明](https://help.steampowered.com/en/faqs/view/21F5-8D5D-0141-7A5E)
 
 ## 自动更新

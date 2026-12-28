@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import shutil
 from pathlib import Path
 
 import pytest
@@ -12,8 +13,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 @pytest.fixture(scope="session")
-def paths() -> Paths:
-    return Paths(ROOT)
+def paths(tmp_path_factory) -> Paths:
+    # Keep the build that CI validated intact for the publishing job.
+    root = tmp_path_factory.mktemp("routemint-build")
+    for name in ("sources", "presets", "templates"):
+        shutil.copytree(ROOT / name, root / name)
+    for name in ("budgets.yaml", "repo.yaml", "upstreams.yaml"):
+        shutil.copy2(ROOT / name, root / name)
+    (ROOT / ".cache").mkdir(exist_ok=True)
+    (root / ".cache").symlink_to(ROOT / ".cache", target_is_directory=True)
+    return Paths(root)
 
 
 @pytest.fixture(scope="session")

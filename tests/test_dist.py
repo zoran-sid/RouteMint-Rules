@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -7,6 +8,7 @@ from pathlib import Path
 import yaml
 
 from builder.evaluate import load_ruleset_list
+from builder.model import Rule
 from builder.spec import ADS_TIERS
 from builder.render import client_filename
 
@@ -64,6 +66,19 @@ def test_manifest_counts_match_rule_files(built):
         if not path.is_file():
             continue
         assert len(load_ruleset_list(path)) == info["total"], category
+
+
+def test_manifest_hashes_cover_the_generated_files(built):
+    files = built.manifest["files"]
+    assert set(files) == {
+        path.relative_to(built.dist).as_posix()
+        for path in built.dist.rglob("*")
+        if path.is_file() and path != built.dist / "manifest.json"
+    }
+    for path, info in files.items():
+        data = (built.dist / path).read_bytes()
+        assert len(data) == info["bytes"], path
+        assert hashlib.sha256(data).hexdigest() == info["sha256"], path
 
 
 def test_config_urls_are_allowlisted(built):
@@ -318,6 +333,40 @@ def test_shadowrocket_update_url_is_a_plain_url_and_named_profile_exists(built):
             rule_urls = [line.split(",")[1] for line in named.read_text().splitlines() if line.startswith("RULE-SET,")]
             assert rule_urls and all(u.startswith("https://raw.githubusercontent.com/") for u in rule_urls)
     assert len(names) == len(built.presets) * len(ADS_TIERS)
+
+
+def test_shadowrocket_baidu_downloads_are_direct_with_system_dns(built):
+    targets = ("pan.baidu.com", "d.pcs.baidu.com", "issuecdn.baidupcs.com",
+               "cache.baiduyuncdn.com", "bj.bcebos.com")
+    for path in _configs(built, "shadowrocket.conf"):
+        text = path.read_text(encoding="utf-8")
+        host_section, rules_section = text.split("[Host]\n", 1)[1].split("[Rule]\n", 1)
+        matched = {}
+        for line in rules_section.splitlines():
+            if not line or line.startswith(("#", "FINAL,", "GEOIP,")):
+                continue
+            kind, value, policy = line.split(",", 2)
+            if kind == "RULE-SET":
+                assert "/baidu-pan/" not in value
+                relative = value.split("/release/", 1)[1]
+                rules = load_ruleset_list(built.dist / relative)
+            else:
+                rules = [Rule.parse(f"{kind},{value}")]
+            for host in targets:
+                if host not in matched:
+                    rule = next((r for r in rules if r.matches_domain(host)), None)
+                    if rule:
+                        matched[host] = policy
+                        assert kind in {"DOMAIN", "DOMAIN-SUFFIX"}, host
+                        dns_name = rule.value if host == rule.value else f"*.{rule.value}"
+                        assert f"{dns_name} = server:system" in host_section.splitlines()
+        assert matched == dict.fromkeys(targets, "DIRECT")
+
+        last_rules = rules_section.rstrip().splitlines()
+        if path.parents[1].name.startswith("cn-mainland"):
+            assert last_rules[-2] == "GEOIP,CN,DIRECT,no-resolve"
+        else:
+            assert "GEOIP,CN,DIRECT,no-resolve" not in last_rules
 
 
 def test_downloads_and_netdisk_use_local_dns_in_every_scene(built):
