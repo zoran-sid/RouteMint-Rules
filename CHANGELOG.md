@@ -2,6 +2,41 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2026-12-31
+
+- **ai**：259 → 260（+1）
+  - 新增：DOMAIN-SUFFIX,workbuddy.ai
+- **ai-others**：196 → 197（+1）
+  - 新增：DOMAIN-SUFFIX,workbuddy.ai
+- **cn**：6342 → 6344（+2）
+  - 新增：DOMAIN-SUFFIX,effirst.com, DOMAIN-SUFFIX,ngarihealth.com
+- **cn-ip**：6248 → 6242（-6）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3431 → 3433（+2）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **game-platform**：506 → 507（+1）
+  - 新增：DOMAIN-SUFFIX,blzstatic.com
+- **google**：627 → 628（+1）
+  - 新增：DOMAIN-SUFFIX,googlegroups.com
+- **max**：64 → 65（+1）
+  - 新增：DOMAIN,d1mgq2hv32qvw2.cloudfront.net
+- **proxy**：18396 → 18400（+4）
+  - 新增：DOMAIN-SUFFIX,nudeov.com, DOMAIN-SUFFIX,protobuf.dev, DOMAIN-SUFFIX,scriptcat.org, DOMAIN-SUFFIX,vneshtbank.ru
+- **reject-ads**：41312 → 41313（+1）
+  - 新增：DOMAIN-SUFFIX,adsbygoogle.com
+- **reject-malware**：22154 → 22179（+25）
+  - 新增：DOMAIN-SUFFIX,102.220.161.192, DOMAIN-SUFFIX,103.254.205.202, DOMAIN-SUFFIX,103.26.83.28, DOMAIN-SUFFIX,103.78.81.106, DOMAIN-SUFFIX,105.184.224.57, DOMAIN-SUFFIX,105.184.51.244, DOMAIN-SUFFIX,105.184.58.218, DOMAIN-SUFFIX,105.186.79.6 …
+  - 删除：DOMAIN-SUFFIX,101.108.6.61, DOMAIN-SUFFIX,103.180.241.200, DOMAIN-SUFFIX,103.226.124.232, DOMAIN-SUFFIX,103.87.194.116, DOMAIN-SUFFIX,105.186.149.113, DOMAIN-SUFFIX,105.224.32.139, DOMAIN-SUFFIX,105.226.5.38, DOMAIN-SUFFIX,106.58.110.228 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40298 | 82292 | 104471 |
+| overseas | 18188 | 60182 | 82361 |
+| overseas-return | 17028 | 59022 | 81201 |
+| cn-mainland-lite | 13558 | 55552 | 77731 |
+
 ## 2026-12-30
 
 - **ai**：258 → 259（+1）
