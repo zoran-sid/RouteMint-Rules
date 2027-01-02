@@ -2,6 +2,25 @@
 
 由每日构建自动生成。只记录规则层面的变化，格式变化不计。
 
+## 2027-01-02
+
+- **cn-ip**：6241 → 6246（+5）
+  - 新增：IP-CIDR,1.0.1.0/24, IP-CIDR,1.0.2.0/23, IP-CIDR,1.0.32.0/19, IP-CIDR,1.0.8.0/21, IP-CIDR,1.1.0.0/24, IP-CIDR,1.1.16.0/20, IP-CIDR,1.1.2.0/23, IP-CIDR,1.1.32.0/19 …
+  - 删除：IP-CIDR,1.0.1.0/24,no-resolve, IP-CIDR,1.0.2.0/23,no-resolve, IP-CIDR,1.0.32.0/19,no-resolve, IP-CIDR,1.0.8.0/21,no-resolve, IP-CIDR,1.1.0.0/24,no-resolve, IP-CIDR,1.1.16.0/20,no-resolve, IP-CIDR,1.1.2.0/23,no-resolve, IP-CIDR,1.1.32.0/19,no-resolve …
+- **cn-ip6**：3428 → 3432（+4）
+  - 新增：IP-CIDR6,2001:250::/30, IP-CIDR6,2001:254::/33, IP-CIDR6,2001:255::/32, IP-CIDR6,2001:4510:1480::/41, IP-CIDR6,2001:4510:400::/40, IP-CIDR6,2001:4511:1480::/41, IP-CIDR6,2001:7fa:5::/48, IP-CIDR6,2001:c68::/32 …
+  - 删除：IP-CIDR6,2001:250::/30,no-resolve, IP-CIDR6,2001:254::/33,no-resolve, IP-CIDR6,2001:255::/32,no-resolve, IP-CIDR6,2001:4510:1480::/41,no-resolve, IP-CIDR6,2001:4510:400::/40,no-resolve, IP-CIDR6,2001:4511:1480::/41,no-resolve, IP-CIDR6,2001:7fa:5::/48,no-resolve, IP-CIDR6,2001:c68::/32,no-resolve …
+- **reject-malware**：22262 → 22308（+46）
+  - 新增：DOMAIN-SUFFIX,0c341048.lazyrabbit.pages.dev, DOMAIN-SUFFIX,0wvgrcrsf82k.youranjushgds.com, DOMAIN-SUFFIX,100.10.4.158, DOMAIN-SUFFIX,101.53.225.60, DOMAIN-SUFFIX,101.53.233.141, DOMAIN-SUFFIX,103.214.22.127, DOMAIN-SUFFIX,103.216.141.62, DOMAIN-SUFFIX,103.240.211.121 …
+  - 删除：DOMAIN-SUFFIX,101.108.134.155, DOMAIN-SUFFIX,101.108.79.252, DOMAIN-SUFFIX,102.220.160.93, DOMAIN-SUFFIX,103.245.237.10, DOMAIN-SUFFIX,105.184.84.90, DOMAIN-SUFFIX,105.187.30.149, DOMAIN-SUFFIX,105.224.47.137, DOMAIN-SUFFIX,105.225.111.24 …
+
+| 预设 | ads-off | ads-light | ads-strict |
+|---|---|---|---|
+| cn-mainland | 40407 | 82401 | 104709 |
+| overseas | 18296 | 60290 | 82598 |
+| overseas-return | 17136 | 59130 | 81438 |
+| cn-mainland-lite | 13667 | 55661 | 77969 |
+
 ## 2027-01-01
 
 - **cn**：6344 → 6449（+105）
